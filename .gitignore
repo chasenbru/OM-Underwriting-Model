@@ -1,0 +1,14 @@
+# API key — never commit this
+.env
+
+# Excel output and input PDFs (deal-specific, not part of the codebase)
+output/
+input/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.egg-info/
